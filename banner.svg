@@ -1,1 +1,64 @@
 
+<svg width="1100" height="380" viewBox="0 0 1100 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="1100" height="380" rx="12" fill="#090D12" />
+
+  
+  <text x="52" y="96" fill="#F8FAFC" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Hussnain Hashmi</text>
+  <text x="52" y="150" fill="#10B981" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">secures systems</text>
+  <text x="52" y="204" fill="#F8FAFC" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">&amp; trains models.</text>
+
+  
+  <text x="52" y="252" fill="#94A3B8" font-family="&#39;Segoe UI&#39;, -apple-system, sans-serif" font-size="15.5">
+    <tspan fill="#E2E8F0" font-weight="700">Cybersecurity</tspan> undergrad focused on
+  </text>
+  <text x="52" y="278" fill="#94A3B8" font-family="&#39;Segoe UI&#39;, -apple-system, sans-serif" font-size="15.5">
+    <tspan fill="#E2E8F0" font-weight="700">offensive labs</tspan>, <tspan fill="#E2E8F0" font-weight="700">network defense</tspan>, and <tspan fill="#E2E8F0" font-weight="700">applied AI</tspan>.
+  </text>
+  <text x="52" y="304" fill="#94A3B8" font-family="&#39;Segoe UI&#39;, -apple-system, sans-serif" font-size="15.5">
+    Solving CTFs by night, fine-tuning PyTorch models &amp;
+  </text>
+  <text x="52" y="330" fill="#94A3B8" font-family="&#39;Segoe UI&#39;, -apple-system, sans-serif" font-size="15.5">
+    shipping full-stack web tools by day.
+  </text>
+
+  
+  <rect x="545" y="32" width="505" height="316" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <rect x="545" y="32" width="505" height="32" rx="10" fill="#162033" />
+  <circle cx="567" cy="48" r="5" fill="#EF4444" />
+  <circle cx="585" cy="48" r="5" fill="#F59E0B" />
+  <circle cx="603" cy="48" r="5" fill="#10B981" />
+  <text x="745" y="52" fill="#64748B" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="12">hussnain@kali: ~</text>
+
+  
+  <text x="570" y="92" fill="#10B981" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">┌──(hussnain㉿kali)-[~]</text>
+  <text x="570" y="112" fill="#10B981" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">└─$</text>
+  <text x="602" y="112" fill="#F8FAFC" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">./profile.sh --verbose</text>
+
+  
+  <text x="570" y="148" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">FIELD    :</text>
+  <text x="665" y="148" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">BS Cybersecurity</text>
+
+  <text x="570" y="174" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">BASE     :</text>
+  <text x="665" y="174" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">Islamabad, Pakistan</text>
+
+  <text x="570" y="200" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">LABS     :</text>
+  <text x="665" y="200" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">TryHackMe • VulnHub • Packet Tracer</text>
+
+  <text x="570" y="226" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">TOOLS    :</text>
+  <text x="665" y="226" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">Kali Linux • Nmap • Wireshark • Nuclei</text>
+
+  <text x="570" y="252" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">FOCUS    :</text>
+  <text x="665" y="252" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">Recon • OSINT • Network Security • AI</text>
+
+  <text x="570" y="278" fill="#38BDF8" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13" font-weight="700">CONTACT  :</text>
+  <text x="665" y="278" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="13">hussnainhashmi2596@gmail.com</text>
+
+  
+  <text x="570" y="316" fill="#10B981" font-family="&#39;Fira Code&#39;, Consolas, monospace" font-size="12.5">[OK] Ready for security &amp; ML collaborations.</text>
+  <rect x="915" y="303" width="8" height="15" fill="#10B981">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>
