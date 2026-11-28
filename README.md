@@ -1,13 +1,17 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=whoami+%3E+Muhammad+Hussnain+Hashmi;Cybersecurity+Undergrad+%7C+CTF+Player;Building+AI%2FML+%26+Security+Tools" alt="Typing SVG" />
-</p>
+<a href="https://www.linkedin.com/in/muhammad-hussnain-hashmi-03a122422">
+  <img src="./banner.svg" alt="Hussnain Hashmi Profile Banner" width="100%" />
+</a>
 
-```bash
-┌──(hussnain@kali)-[~]
-└─$ cat profile.json
-{
-  "role": "BS Cybersecurity Student",
-  "focus": ["Offensive & Defensive Security", "Machine Learning / LoRA", "Web & Database Systems"],
-  "labs": ["TryHackMe", "VulnHub", "Cisco Packet Tracer"],
-  "certifications": ["OPSWAT ICIP", "Cisco Packet Tracer", "Cybersecurity Fundamentals"]
-}
+<br />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-hussnain-hashmi-03a122422">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=10B981" />
+  </a>
+  <a href="mailto:hussnainhashmi2596@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" />
+  </a>
+  <a href="https://github.com/hashmi18?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge&logo=github&logoColor=10B981" />
+  </a>
+</p>
